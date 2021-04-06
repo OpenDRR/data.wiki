@@ -1,0 +1,58 @@
+# DSRA
+
+- [ ] dsra_acm6p5_beaufort_all_indicators_b
+- [ ] dsra_acm6p5_beaufort_all_indicators_s
+- [ ] dsra_acm7p2_lrdmf_all_indicators_b
+- [ ] dsra_acm7p2_lrdmf_all_indicators_s
+- [ ] dsra_idm4p7_sidney_all_indicators_b
+- [ ] dsra_idm4p7_sidney_all_indicators_s
+- [ ] dsra_idm4p8_sidney_all_indicators_b
+- [ ] dsra_idm4p8_sidney_all_indicators_s
+- [ ] dsra_idm5p0_sidney_all_indicators_b
+- [ ] dsra_idm5p0_sidney_all_indicators_s
+- [ ] dsra_idm5p2_sidney_all_indicators_b
+- [ ] dsra_idm5p2_sidney_all_indicators_s
+- [ ] dsra_idm5p4_sidney_all_indicators_b
+- [ ] dsra_idm5p4_sidney_all_indicators_s
+- [ ] dsra_idm5p6_sidney_all_indicators_b
+- [ ] dsra_idm5p6_sidney_all_indicators_s
+- [ ] dsra_idm5p8_sidney_all_indicators_b
+- [ ] dsra_idm5p8_sidney_all_indicators_s
+- [ ] dsra_idm6p0_sidney_all_indicators_b
+- [ ] dsra_idm6p0_sidney_all_indicators_s
+- [ ] dsra_idm6p2_sidney_all_indicators_b
+- [ ] dsra_idm6p2_sidney_all_indicators_s
+- [ ] dsra_idm6p4_sidney_all_indicators_b
+- [ ] dsra_idm6p4_sidney_all_indicators_s
+- [ ] dsra_idm6p6_sidney_all_indicators_b
+- [ ] dsra_idm6p6_sidney_all_indicators_s
+- [ ] dsra_idm6p8_jdfpathways_all_indicators_b
+- [ ] dsra_idm6p8_jdfpathways_all_indicators_s
+- [ ] dsra_idm6p8_sidney_all_indicators_b
+- [ ] dsra_idm6p8_sidney_all_indicators_s
+- [ ] dsra_idm7p0_sidney_all_indicators_b
+- [ ] dsra_idm7p0_sidney_all_indicators_s
+- [ ] dsra_idm7p1_sidney_all_indicators_b
+- [ ] dsra_idm7p1_sidney_all_indicators_s
+- [ ] dsra_idm7p1_sidneytest_all_indicators_b
+- [ ] dsra_idm7p1_sidneytest_all_indicators_s
+- [ ] dsra_scm7p0_montrealnw_all_indicators_b
+- [ ] dsra_scm7p0_montrealnw_all_indicators_s
+- [ ] dsra_scm7p0_montrealnwcanshm5_all_indicators_b
+- [ ] dsra_scm7p0_montrealnwcanshm5_all_indicators_s
+- [ ] dsra_sim9p0_cszlockedtrans_all_indicators_b
+- [ ] dsra_sim9p0_cszlockedtrans_all_indicators_s
+
+# NHS Layers
+
+- [x] nhsl_hazard_threat_all_indicators_b *COMPLETE*
+- [x] nhsl_hazard_threat_all_indicators_s *COMPLETE*
+- [x] nhsl_physical_exposure_all_indicators_b *COMPLETE*
+- [x] nhsl_physical_exposure_all_indicators_s *COMPLETE*
+- [x] nhsl_risk_dynamics_all_indicators *COMPLETE*
+- [x] nhsl_social_fabric_all_indicators_s *COMPLETE*
+
+# PSRA
+
+- [ ] psra_xx_all_indicators_b *IN PROGRESS on FGP*
+- [ ] psra_xx_all_indicators_s *IN PROGRESS on FGP*
