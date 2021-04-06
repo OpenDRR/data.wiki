@@ -1,3 +1,13 @@
+For each of the datasets listed below, a metadata template needs to be provided.
+
+Template: https://github.com/OpenDRR/data/raw/main/metadata/Metadata_Minimum_Partner_Information_Form_v2.xlsx 
+
+### Instructions:
+
+1. download template at the link above
+2. rename it using the dataset name provided in the list below
+3. fill out the template and save it to the metadata directory
+
 # DSRA
 
 - [ ] dsra_acm6p5_beaufort_all_indicators_b
@@ -53,6 +63,8 @@
 - [x] nhsl_social_fabric_all_indicators_s *COMPLETE*
 
 # PSRA
+
+*NOTE: these are being prepared in the FGP metadata editor*
 
 - [ ] psra_xx_all_indicators_b *IN PROGRESS on FGP*
 - [ ] psra_xx_all_indicators_s *IN PROGRESS on FGP*
