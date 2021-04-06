@@ -66,5 +66,7 @@ Template: https://github.com/OpenDRR/data/raw/main/metadata/Metadata_Minimum_Par
 
 *NOTE: these are being prepared in the FGP metadata editor*
 
+https://gcgeo.gc.ca/geonetwork/metadata/eng/7590d295-5c17-44c8-ad2e-2e8f1a4b6054
+
 - [ ] psra_xx_all_indicators_b *IN PROGRESS on FGP*
 - [ ] psra_xx_all_indicators_s *IN PROGRESS on FGP*
