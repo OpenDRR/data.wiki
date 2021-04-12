@@ -18,7 +18,7 @@ Although developed to support quantitative risk assessments and implementation o
 
 Description of layer...
 
-** Resources **
+#### Resources
 * download list item (e.g. WMS)
 * download list item (e.g. ESRI REST)
 * download list item (e.g. FTP)
