@@ -1,12 +1,10 @@
-# National Datasets
-
-## National Human Settlement Layer
+# National Human Settlement Layer
 
 Description of the NHSL....
 
-### Layers
+## Layers
 
-#### Hazard Threat
+### Hazard Threat
 
 Description of layer...
 
@@ -15,7 +13,7 @@ Description of layer...
 * download list item (e.g. ESRI REST)
 * download list item (e.g. FTP)
 
-#### Physical Exposure
+### Physical Exposure
 
 Description of layer...
 
