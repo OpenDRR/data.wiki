@@ -27,7 +27,7 @@ Description of layer...
 
 Description of layer...
 
-** Resources **
+#### Resources
 * download list item (e.g. WMS)
 * download list item (e.g. ESRI REST)
 * download list item (e.g. FTP)
