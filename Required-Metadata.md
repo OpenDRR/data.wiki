@@ -9,49 +9,28 @@ Template: https://github.com/OpenDRR/data/raw/main/metadata/Metadata_Minimum_Par
 3. fill out the template and save it to the metadata directory
 
 # DSRA
-
-- [ ] dsra_acm6p5_beaufort_all_indicators_b
-- [ ] dsra_acm6p5_beaufort_all_indicators_s
-- [ ] dsra_acm7p2_lrdmf_all_indicators_b
-- [ ] dsra_acm7p2_lrdmf_all_indicators_s
-- [ ] dsra_idm4p7_sidney_all_indicators_b
-- [ ] dsra_idm4p7_sidney_all_indicators_s
-- [ ] dsra_idm4p8_sidney_all_indicators_b
-- [ ] dsra_idm4p8_sidney_all_indicators_s
-- [ ] dsra_idm5p0_sidney_all_indicators_b
-- [ ] dsra_idm5p0_sidney_all_indicators_s
-- [ ] dsra_idm5p2_sidney_all_indicators_b
-- [ ] dsra_idm5p2_sidney_all_indicators_s
-- [ ] dsra_idm5p4_sidney_all_indicators_b
-- [ ] dsra_idm5p4_sidney_all_indicators_s
-- [ ] dsra_idm5p6_sidney_all_indicators_b
-- [ ] dsra_idm5p6_sidney_all_indicators_s
-- [ ] dsra_idm5p8_sidney_all_indicators_b
-- [ ] dsra_idm5p8_sidney_all_indicators_s
-- [ ] dsra_idm6p0_sidney_all_indicators_b
-- [ ] dsra_idm6p0_sidney_all_indicators_s
-- [ ] dsra_idm6p2_sidney_all_indicators_b
-- [ ] dsra_idm6p2_sidney_all_indicators_s
-- [ ] dsra_idm6p4_sidney_all_indicators_b
-- [ ] dsra_idm6p4_sidney_all_indicators_s
-- [ ] dsra_idm6p6_sidney_all_indicators_b
-- [ ] dsra_idm6p6_sidney_all_indicators_s
-- [ ] dsra_idm6p8_jdfpathways_all_indicators_b
-- [ ] dsra_idm6p8_jdfpathways_all_indicators_s
-- [ ] dsra_idm6p8_sidney_all_indicators_b
-- [ ] dsra_idm6p8_sidney_all_indicators_s
-- [ ] dsra_idm7p0_sidney_all_indicators_b
-- [ ] dsra_idm7p0_sidney_all_indicators_s
-- [ ] dsra_idm7p1_sidney_all_indicators_b
-- [ ] dsra_idm7p1_sidney_all_indicators_s
-- [ ] dsra_idm7p1_sidneytest_all_indicators_b
-- [ ] dsra_idm7p1_sidneytest_all_indicators_s
-- [ ] dsra_scm7p0_montrealnw_all_indicators_b
-- [ ] dsra_scm7p0_montrealnw_all_indicators_s
-- [ ] dsra_scm7p0_montrealnwcanshm5_all_indicators_b
-- [ ] dsra_scm7p0_montrealnwcanshm5_all_indicators_s
-- [ ] dsra_sim9p0_cszlockedtrans_all_indicators_b
-- [ ] dsra_sim9p0_cszlockedtrans_all_indicators_s
+Note: this is a temporary list of items in the FINISHED folder of the scenario_catalogue repo. It will be replaced when final models are added.
+- [ ] ACM6p5_Beaufort_b
+- [ ] ACM7p2_LRDMF_b
+- [ ] IDM4p7_Sidney_b
+- [ ] IDM4p8_Sidney_b
+- [ ] IDM5p0_Sidney_b
+- [ ] IDM5p2_Sidney_b
+- [ ] IDM5p4_Sidney_b
+- [ ] IDM5p6_Sidney_b
+- [ ] IDM5p8_Sidney_b
+- [ ] IDM6p0_Sidney_b
+- [ ] IDM6p2_Sidney_b
+- [ ] IDM6p4_Sidney_b
+- [ ] IDM6p6_Sidney_b
+- [ ] IDM6p8_JdFPathways_b
+- [ ] IDM6p8_Sidney_b
+- [ ] IDM7p0_Sidney_b
+- [ ] IDM7p1_Sidney_b
+- [ ] SCM6p5_Ottawa_b
+- [ ] SCM7p0_MontrealNW_b
+- [ ] SIM9p0_CSZlockedtrans_b
+- [ ] SIM9p0_CascadiaInterfaceBestFault_b
 
 # NHS Layers
 
